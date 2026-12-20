@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+ucus_izi.png
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/

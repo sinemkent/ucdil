@@ -1,0 +1,10 @@
+# UçDil örnek programı: 3 m'de kalk, kenarı 4 m olan kare çiz, iniş yap
+kalk 3;
+hız 2;
+tekrarla 4 {
+    git ileri 4;
+    dön sağ 90;
+};
+yüksel 1.5;
+bekle 3;
+in;

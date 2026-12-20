@@ -1,0 +1,9 @@
+torch
+numpy
+matplotlib
+pymavlink
+# ses için:
+faster-whisper
+sounddevice
+# isteğe bağlı sesli geri bildirim:
+# pyttsx3
