@@ -1,6 +1,8 @@
 # UçDil: Türkçe Sesli Komutla İHA Kontrolü için Bağlamdan Bağımsız Bir Komut Dili ve Gramer Kısıtlı Küçük Dil Modeli
 
-**Ders:** Formal Diller ve Otomata Teorisi — ek puan projesi
+**Ders:** Formal Diller ve Otomata Teorisi — ek puan projesi  
+**Hazırlayan:** Sinem Kent (25290179)  
+**Kurum:** Ankara Üniversitesi, Yapay Zekâ ve Veri Mühendisliği  
 **Tarih:** Aralık 2026
 
 ---

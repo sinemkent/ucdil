@@ -1,6 +1,8 @@
 # UçDil — Türkçe Sesli Komutla İHA Kontrolü
 
-Formal Diller ve Otomata Teorisi ek puan projesi. **Ayrıntılı rapor: [RAPOR.md](RAPOR.md)**
+Formal Diller ve Otomata Teorisi ek puan projesi — **Sinem Kent (25290179)**, Ankara Üniversitesi Yapay Zekâ ve Veri Mühendisliği.
+
+**Ayrıntılı rapor: [RAPOR.md](RAPOR.md)**
 
 Türkçe konuş → sıfırdan eğitilmiş 0,6 MB'lık dil modeli, CFG ile tanımlanan **UçDil** koduna çevirsin → kod ayrıştırılıp güvenlik denetiminden geçsin → drone uçsun.
 
